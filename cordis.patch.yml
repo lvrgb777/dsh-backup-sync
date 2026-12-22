@@ -1,0 +1,6 @@
+# Bundle layer: insert the backup plugin row. Its schema supplies the
+# default backup folder; the profile's own patch (or the Plugins page)
+# can override targetDir without editing this file.
+- insert:
+    - id: dsh-backup-sync
+      name: dsh-backup-sync

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH backup sync",
+    "description": "Copies DSH work records and local skills to a chosen folder on every startup, incrementally. Sessions, skills, workspace registry, attachments, profile data and profile configuration are included; credentials, logs, caches, runtimes, workspace files and node_modules are excluded. Open Plugins → DSH backup sync and open the dsh-backup-sync row to set the folder. The default is ~/DSH-Backups."
+  }
+}

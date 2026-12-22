@@ -1,0 +1,63 @@
+{
+  "name": "dsh-backup-sync",
+  "version": "1.0.0",
+  "description": "每次启动 DSH 时，把工作记录与本地 skill 增量备份到可自定义的文件夹。",
+  "author": "lvrgb777",
+  "license": "MIT",
+  "homepage": "https://lvrgb777.github.io/dsh-backup-sync/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lvrgb777/dsh-backup-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lvrgb777/dsh-backup-sync/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "backup",
+    "skills",
+    "mit-license"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "scripts",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0 <5",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.3 <1",
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

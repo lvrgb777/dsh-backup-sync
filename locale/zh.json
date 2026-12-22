@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH 记录自动备份",
+    "description": "每次启动 DSH 时，把工作记录与本地 skill 增量备份到指定文件夹。包含会话、skill、工作区列表、附件、profile 数据和 profile 配置；不包含凭据、日志、缓存、运行时、工作区项目文件和 node_modules。在“插件 → DSH 记录自动备份”中打开 dsh-backup-sync 行即可修改文件夹，默认是 ~/DSH-Backups。"
+  }
+}

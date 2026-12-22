@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+dsh-backup/
+test/*.out
+test/*.err
