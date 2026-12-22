@@ -1,6 +1,7 @@
 # DSH 记录自动备份（dsh-backup-sync）
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Tests](https://github.com/lvrgb777/dsh-backup-sync/actions/workflows/test.yml/badge.svg)](https://github.com/lvrgb777/dsh-backup-sync/actions/workflows/test.yml)
 [![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.3-blue)](https://github.com/deepseek-ai/deepseek-harness)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 
