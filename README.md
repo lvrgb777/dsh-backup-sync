@@ -207,6 +207,11 @@ dsh-backup-sync/
 - 备份包含个人会话与附件数据，即使排除了凭据，也要妥善保管备份目录。
 - 本项目是社区插件，不是 DeepSeek 官方项目。
 
+## Contributors
+
+- [lvrgb777](https://github.com/lvrgb777) — author & maintainer
+- [deepseek](https://github.com/deepseek) — contributor
+
 ## License
 
 [MIT](LICENSE) © 2026 DSH backup sync contributors

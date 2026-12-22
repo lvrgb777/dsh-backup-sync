@@ -3,6 +3,12 @@
   "version": "1.0.0",
   "description": "每次启动 DSH 时，把工作记录与本地 skill 增量备份到可自定义的文件夹。",
   "author": "lvrgb777",
+  "contributors": [
+    {
+      "name": "deepseek",
+      "url": "https://github.com/deepseek"
+    }
+  ],
   "license": "MIT",
   "homepage": "https://lvrgb777.github.io/dsh-backup-sync/",
   "repository": {
